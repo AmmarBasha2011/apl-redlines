@@ -1,0 +1,20 @@
+{
+  "name": "redlines",
+  "package": "redlines",
+  "version": "1.0.0",
+  "title": "مكتبة redlines — مكتبة redlines للغة APL للغة APL",
+  "description": "مكتبة redlines للغة APL. كلمات عربية للغة APL تلف حزمة redlines.",
+  "entry": "redlines_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "redlines"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "redlines"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-redlines"
+}
