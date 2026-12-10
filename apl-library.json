@@ -3,7 +3,7 @@
  "package": "redlines",
  "version": "1.0.0",
  "title": "مكتبة redlines للغة APL",
- "description": "مكتبة redlines للغة APL. كلمات عربية للغة APL تلف حزمة redlines.",
+ "description": "إظهار فروق النصوص كتغييرات متعقّبة بأسماء عربية: المستندات وPDF.",
  "entry": "redlines_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
